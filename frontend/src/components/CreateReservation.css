@@ -1,0 +1,281 @@
+.reservation-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.reservation-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 2rem;
+}
+
+@media (max-width: 900px) {
+    .reservation-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Form Styles */
+.reservation-form {
+    padding: 2rem;
+}
+
+.reservation-form h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+    color: var(--text-main);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+/* Guest Selector */
+.guest-selector {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.guest-btn {
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    background: var(--bg-card);
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.guest-btn:hover {
+    border-color: var(--primary-color);
+    background: rgba(124, 58, 237, 0.1);
+}
+
+.guest-btn.active {
+    background: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* Summary Card */
+.summary-card {
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(124, 58, 237, 0.05));
+    border: 1px solid var(--primary-color);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-card h4 {
+    margin: 0 0 0.5rem 0;
+    color: var(--primary-color);
+}
+
+.summary-card p {
+    margin: 0.3rem 0;
+    font-size: 0.95rem;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+}
+
+.submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Floor Plan Styles */
+.floor-plan {
+    padding: 2rem;
+    background: var(--bg-card);
+}
+
+.floor-plan h3 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.select-date-prompt,
+.loading-tables {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* Legend */
+.legend {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    padding: 0.75rem;
+    background: var(--bg-body);
+    border-radius: 8px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+}
+
+.legend-item::before {
+    content: '';
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+}
+
+.legend-item.available::before {
+    background: #d1fae5;
+    border: 2px solid #10b981;
+}
+
+.legend-item.selected::before {
+    background: #dbeafe;
+    border: 2px solid var(--primary-color);
+}
+
+.legend-item.booked::before {
+    background: #fee2e2;
+    border: 2px solid #ef4444;
+}
+
+.legend-item.too-small::before {
+    background: #f3f4f6;
+    border: 2px dashed #9ca3af;
+}
+
+/* Floor Layout */
+.floor-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.table-section {
+    padding: 1rem;
+    border-radius: 12px;
+    background: var(--bg-body);
+}
+
+.section-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table-row {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.table-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+/* Table Visual */
+.table-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-align: center;
+}
+
+.table-visual.small {
+    width: 100px;
+    height: 80px;
+}
+
+.table-visual.medium {
+    min-height: 90px;
+}
+
+.table-visual.large {
+    width: 140px;
+    height: 100px;
+}
+
+.table-num {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.table-seats {
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
+
+/* Table States */
+.table-visual.available {
+    background: #d1fae5;
+    border: 2px solid #10b981;
+    color: #065f46;
+}
+
+.table-visual.available:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+.table-visual.selected {
+    background: linear-gradient(135deg, #dbeafe, #c7d2fe);
+    border: 3px solid var(--primary-color);
+    color: #4338ca;
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.35);
+}
+
+.table-visual.booked {
+    background: #fee2e2;
+    border: 2px solid #ef4444;
+    color: #991b1b;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.table-visual.too-small {
+    background: #f3f4f6;
+    border: 2px dashed #9ca3af;
+    color: #6b7280;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Private Section Styling */
+.private-section {
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.05), rgba(124, 58, 237, 0.02));
+    border: 1px dashed var(--primary-color);
+}
+
+.private-section .section-label {
+    color: var(--primary-color);
+}

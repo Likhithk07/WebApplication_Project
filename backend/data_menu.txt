@@ -1,0 +1,8 @@
+1|Margherita Pizza|Main Course|12.00|t
+2|Pepperoni Pizza|Main Course|14.50|t
+3|Caesar Salad|Appetizer|8.00|t
+4|Garlic Bread|Appetizer|5.50|t
+5|Coke|Beverage|2.50|t
+6|Orange Juice|Beverage|4.00|t
+7|Chocolate Cake|Dessert|6.00|t
+8|Tiramisu|Dessert|7.50|t

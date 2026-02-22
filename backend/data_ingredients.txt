@@ -1,0 +1,10 @@
+4|Pepperoni|20|5|units
+8|Orange|40|5|units
+9|Flour|30|5|units
+10|Chocolate|20|5|units
+1|Pizza Dough|47|5|units
+2|Mozzarella Cheese|49|5|units
+3|Tomato Sauce|49|5|units
+5|Lettuce|23|5|units
+6|Croutons|33|5|units
+7|Coke Can|97|10|units
